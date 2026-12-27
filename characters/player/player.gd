@@ -40,20 +40,21 @@ func _process(delta: float) -> void:
 
 func _shoot() -> void:
 	if bullet_scene == null:
+		push_warning("Geen bullet_scene ingesteld op Player!")
 		return
 	
 	var bullet := bullet_scene.instantiate()
 	
+	# 1. EERST in de tree zetten
+	get_tree().current_scene.add_child(bullet)
+	
+	# 2. DAN pas global_position en rotatie instellen
 	var spawn_pos: Vector2
 	if has_node("Muzzle"):
 		spawn_pos = $Muzzle.global_position
-		print("Muzzle exists at: ", spawn_pos, " | Player at: ", global_position)
 	else:
 		spawn_pos = global_position + muzzle_offset.rotated(rotation)
-		print("Fallback spawn at: ", spawn_pos, " | Player at: ", global_position)
 	
 	bullet.global_position = spawn_pos
 	bullet.rotation = rotation
 	bullet.direction = Vector2.UP.rotated(rotation)
-	
-	get_tree().current_scene.add_child(bullet)
