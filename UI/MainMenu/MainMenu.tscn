@@ -1,0 +1,95 @@
+[gd_scene load_steps=2 format=3 uid="uid://ce5mxoaxpq1xe"]
+
+[ext_resource type="Script" uid="uid://bchjq7w4jjrvg" path="res://UI/MainMenu/main_menu.gd" id="1_8fkdr"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8fkdr")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.039215688, 0.039215688, 0.078431375, 1)
+
+[node name="StartPanel" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="StartVBox" type="VBoxContainer" parent="StartPanel"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="TitleLabel" type="Label" parent="StartPanel/StartVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+text = "ASTEROIDS"
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="StartPanel/StartVBox"]
+custom_minimum_size = Vector2(240, 50)
+layout_mode = 2
+text = "START"
+
+[node name="ExitButton" type="Button" parent="StartPanel/StartVBox"]
+custom_minimum_size = Vector2(240, 50)
+layout_mode = 2
+text = "EXIT"
+
+[node name="DifficultyPanel" type="CenterContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DiffVBox" type="VBoxContainer" parent="DifficultyPanel"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="DifficultyLabel" type="Label" parent="DifficultyPanel/DiffVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "SELECT DIFFICULTY"
+horizontal_alignment = 1
+
+[node name="EasyButton" type="Button" parent="DifficultyPanel/DiffVBox"]
+custom_minimum_size = Vector2(240, 50)
+layout_mode = 2
+text = "EASY"
+
+[node name="NormalButton" type="Button" parent="DifficultyPanel/DiffVBox"]
+custom_minimum_size = Vector2(240, 50)
+layout_mode = 2
+text = "NORMAL"
+
+[node name="HardButton" type="Button" parent="DifficultyPanel/DiffVBox"]
+custom_minimum_size = Vector2(240, 50)
+layout_mode = 2
+text = "HARD"
+
+[node name="BackButton" type="Button" parent="DifficultyPanel/DiffVBox"]
+custom_minimum_size = Vector2(240, 50)
+layout_mode = 2
+text = "BACK"
+
+[connection signal="pressed" from="StartPanel/StartVBox/StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="StartPanel/StartVBox/ExitButton" to="." method="_on_exit_button_pressed"]
+[connection signal="pressed" from="DifficultyPanel/DiffVBox/EasyButton" to="." method="_on_easy_button_pressed"]
+[connection signal="pressed" from="DifficultyPanel/DiffVBox/NormalButton" to="." method="_on_normal_button_pressed"]
+[connection signal="pressed" from="DifficultyPanel/DiffVBox/HardButton" to="." method="_on_hard_button_pressed"]
+[connection signal="pressed" from="DifficultyPanel/DiffVBox/BackButton" to="." method="_on_back_button_pressed"]

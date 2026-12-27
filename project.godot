@@ -11,9 +11,14 @@ config_version=5
 [application]
 
 config/name="Astroids"
-run/main_scene="uid://qiv8vp5r3foj"
+run/main_scene="uid://ce5mxoaxpq1xe"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+GameState="*res://data/gamestate.gd"
+SceneManager="*res://data/scenemanager.gd"
 
 [display]
 

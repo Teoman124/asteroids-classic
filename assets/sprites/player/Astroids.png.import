@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://oeqaghbw8dpo"
-path="res://.godot/imported/Astroids.png-59ee362d2aeef398318c47ddc36a7426.ctex"
+path="res://.godot/imported/Astroids.png-40e58573d168a7d59a04e980d67e3744.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/Astroids.png"
-dest_files=["res://.godot/imported/Astroids.png-59ee362d2aeef398318c47ddc36a7426.ctex"]
+source_file="res://assets/sprites/player/Astroids.png"
+dest_files=["res://.godot/imported/Astroids.png-40e58573d168a7d59a04e980d67e3744.ctex"]
 
 [params]
 
