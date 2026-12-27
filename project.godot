@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Astroids"
+config/name="Astroids Classic"
 run/main_scene="uid://ce5mxoaxpq1xe"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
