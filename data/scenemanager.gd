@@ -1,8 +1,8 @@
 # data/scenemanager.gd
 extends Node
 
-const MAIN_MENU := "res://UI/MainMenu/MainMenu.tscn"
-const GAME := "res://scenes/game.tscn"
+const MAIN_MENU := "res://scenes/MainMenu/MainMenu.tscn"
+const GAME := "res://scenes/game/Game.tscn"
 
 var _fade_rect: ColorRect
 var _is_transitioning := false

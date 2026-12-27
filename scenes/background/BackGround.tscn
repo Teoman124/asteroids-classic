@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cnnp6vkcfxoc1"]
+
+[ext_resource type="Script" uid="uid://i72tl0vu42oa" path="res://scenes/background/background.gd" id="1_3pl22"]
+
+[node name="BackGround" type="Node2D"]
+script = ExtResource("1_3pl22")
