@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://becmsc44aybgh"]
+
+[ext_resource type="Script" uid="uid://waftujd1ex72" path="res://scenes/asteroide/asteroide.gd" id="1_oqhmp"]
+
+[node name="AsteroidSmallSlow" type="Node2D"]
+script = ExtResource("1_oqhmp")

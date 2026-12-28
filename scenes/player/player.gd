@@ -31,6 +31,16 @@ func _physics_process(delta: float) -> void:
 	velocity = velocity.limit_length(max_speed)
 
 	move_and_slide()
+	
+	for i in get_slide_collision_count():
+		var col := get_slide_collision(i)
+		if col.get_collider() is Asteroide:
+			die()
+			return
+
+func die() -> void:
+	# later nog dingen toevoegen 
+	queue_free()
 
 func _process(delta: float) -> void:
 	_fire_cooldown -= delta
