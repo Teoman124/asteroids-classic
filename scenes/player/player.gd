@@ -37,6 +37,7 @@ func _process(delta: float) -> void:
 	if Input.is_action_pressed("shoot") and _fire_cooldown <= 0.0:
 		_shoot()
 		_fire_cooldown = fire_rate
+	position = Border.wrap(position, 16.0, get_viewport_rect().size)
 
 func _shoot() -> void:
 	if bullet_scene == null:

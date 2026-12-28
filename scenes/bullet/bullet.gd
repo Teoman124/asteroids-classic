@@ -14,6 +14,7 @@ func _physics_process(delta: float) -> void:
 	lifetime -= delta
 	if lifetime <= 0.0:
 		queue_free()
+	position = Border.wrap(position, 2.0, get_viewport_rect().size)
 
 func _on_body_entered(body: Node2D) -> void:
 	# Later: check of het een asteroïde is en die laten splitsen
