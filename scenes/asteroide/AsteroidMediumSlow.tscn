@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://bacnf6ygnseif"]
+
+[ext_resource type="Script" uid="uid://waftujd1ex72" path="res://scenes/asteroide/asteroide.gd" id="1_1x5gy"]
+
+[node name="AsteroidMediumSlow" type="CharacterBody2D"]
+script = ExtResource("1_1x5gy")
+speed = 175.0
+spin_time = 0.75
+size_level = 1

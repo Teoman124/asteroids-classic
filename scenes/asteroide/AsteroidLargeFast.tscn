@@ -2,5 +2,7 @@
 
 [ext_resource type="Script" uid="uid://waftujd1ex72" path="res://scenes/asteroide/asteroide.gd" id="1_4pq01"]
 
-[node name="AsteroidLargeFast" type="Node2D"]
+[node name="AsteroidLargeFast" type="CharacterBody2D"]
 script = ExtResource("1_4pq01")
+speed = 600.0
+spin_time = 1.2
