@@ -1,19 +1,17 @@
+Design 
+4 core designs voor de grote
 
+4 core designs voor de medium
 
-1. player movement goed maken 
-2. schieten als player
-3 backround manken
-3.1 de backround random stippen geven (geeft een sterren gevoel)
-4. astroides maken van grote dus je hebt 5 grotes 
-4.1 maak verschilende versies van de astroides qua grote 
-4.2 maak de splitsing van de astroides random
-5 je start met makkelijk en daarna gaat het naar moeilijk ongeveer tot lvl 20 (eigelijk tot oneindig) bij een bepaalde punt kan je zeggen dat er geen astroides meer zijn en dan ga je naar de home menu
-6 later kan je infinite mode dan kies je een moeilijkhied aan en dan speel je het 
-7 soms als je een astroide breekt krijg je een HP drop dus een exstra leven de max op HP is 3
-8 je kan ook een shield krijgen maar dat krijg je bij 5 10 15 etc dus niet vaak ofzo
+4 core designs voor de kleine
 
-9 moeilijktheids curf met lvls 
-10 eind menu met high score hoeveel astroids etc als je spel eindigd
+de grote kunnen 2 van de mediums bevatten
 
-hoe gaat de einde van de game komen?
-arcade is te dichtbij de main game maar ik wil wel een endless optie voor om te relaxen 
+de shape van de asteroid kan niet de zelfde shape van de child zijn
+
+randomnes
+random speed, scale en multiplication with the child asteroids
+
+core
+ik wil dat alle asteroids van 3 main desigfns afhaken en daarop worden uniek gemnaakt zoals
+speed scale en de richting van waar ze naar toegaan een asteroid die een kant opgaat kan niet een 180 doen ofzo 
